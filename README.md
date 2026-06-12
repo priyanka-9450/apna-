@@ -1,3 +1,3 @@
 # apna-
 This is my first repository
-Author - priyanka yadav
+Author - priyanka (apna)
